@@ -1,0 +1,7 @@
+*.keras
+*.h5
+*.zip
+data/
+train_images/
+test_images/
+mlruns/

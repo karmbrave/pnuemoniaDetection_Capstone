@@ -1,0 +1,8 @@
+tensorflow
+streamlit
+pydicom
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+mlflow
